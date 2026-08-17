@@ -1,1 +1,25 @@
-{}
+{
+    "products":[
+        {
+            "id": 1,
+            "name": "Produto 1",
+            "price": 45.99,
+            "description": "Lorem ipsum" 
+        },
+        {
+            "id": 1,
+            "name": "Produto 1",
+            "price": 45.99,
+            "description": "Lorem ipsum" 
+
+        }
+    ],
+       "users":[ 
+        {
+            "id": 1,
+            "name": "Raduan",
+            "e-mail": "raduan@outlook.com"
+
+        }
+    ]
+}
