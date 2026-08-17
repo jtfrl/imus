@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Product 1",
+        "price": 45.99,
+        "category": "Ticket",
+        "Avaliable": true
+    },
+    {
+        "id": 2,
+        "name":"Product 2",
+        "price":28.79,
+        "category":"Merch",
+        "inStock": true
+    }
+]
