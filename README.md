@@ -23,7 +23,7 @@ Node.js, Postman e Express.js para back-end devem aparecer também.
 
 ## Fase atual do projeto
 
-_Legenda:_✅ = _já feita_ | ▶️ = _em execução_<br>
+_Legenda:_  ✅ = _já feita_ | ▶️ = _em execução_<br>
 ✅ Planejamento de modelação de dados;<br>
 ▶️ Configuração do backend<br>
 
