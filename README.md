@@ -14,3 +14,16 @@ iMus/
 └── ReadMe.md
 
 ``` 
+
+## Recursos a serem utilizados
+
+O projeto, prioritariamente, serve tanto para alimentar meu portifólio de projetos, como para aprimorar meus conhecimentos em JavaScript, React e API Restful. 
+
+Node.js, Postman e Express.js para back-end devem aparecer também.  
+
+## Fase atual do projeto
+
+_Legenda:_✅ = _já feita_ | ▶️ = _em execução_
+✅ Planejamento de modelação de dados;
+▶️ Configuração do backend
+
