@@ -5,7 +5,7 @@ function Test(){
 
     return(
         <div>
-            {products.maṕ(product=>(
+            {products.map(product=>(
                 <div key={products.id}>
                     <h3>{product.name}</h3>
                     <p>R${product.price}</p>
